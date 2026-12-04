@@ -61,9 +61,10 @@ My current skills include:
 
 ## Professional Links
 
+
 - [GitHub](https://github.com/pranjalptll1210-alt)
-- [LinkedIn](www.linkedin.com/in/pranjal-jp-patel)
-- [Résumé](https://pranjalptll1210-alt.github.io/is117005-research/pranjal-patel-resume-2026.pdf)
+- [LinkedIn](https://www.linkedin.com/in/pranjal-jp-patel)
+- [Résumé](https://github.com/pranjalptll1210-alt/is117005-research/blob/main/docs/public/pranjal-patel-resume-2026.pdf)
 ---
 
 ## How I Used AI
