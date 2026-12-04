@@ -63,7 +63,7 @@ My current skills include:
 
 - [GitHub](https://github.com/pranjalptll1210-alt)
 - [LinkedIn](www.linkedin.com/in/pranjal-jp-patel)
-- [Résumé](PASTE-RESUME-LINK-HERE)
+- [Résumé](./Pranjal%20Patel%20Resume%202026.pdf)
 
 ---
 
