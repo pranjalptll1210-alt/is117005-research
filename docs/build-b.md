@@ -28,10 +28,10 @@ Through my coursework and projects, I have worked with web development, database
 
 ## Professional Links
 
+
 - [GitHub](https://github.com/pranjalptll1210-alt)
-- [LinkedIn](https://www.linkedin.com/in/pranjal-j-patel)
-- [Resume](./pranjal-patel-resume-2026.pdf)
----
+- [LinkedIn](https://www.linkedin.com/in/pranjal-jp-patel)
+- [Résumé](https://github.com/pranjalptll1210-alt/is117005-research/raw/refs/heads/main/docs/public/pranjal-patel-resume-2026.pdf)
 
 ## Featured Projects
 
