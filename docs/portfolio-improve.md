@@ -11,6 +11,6 @@ I selected Build A as my final version.
 ## Project Links
 
 - [Build A](https://pranjalptll1210-alt.github.io/is117005-research/build-a.html)
-- [Build B](https://pranjalptll1210-alt.github.io/is117005-research/build-b.html)
-- [Source Code](https://github.com/pranjalptll1210-alt/is117005-research)
+- [OFFHOUR Build B](https://pranjalptll1210-alt.github.io/is117-brand-studio/build-b.html)
+- [OFFHOUR Source Code](https://github.com/pranjalptll1210-alt/is117-brand-studio)
 - [Peer Feedback](https://github.com/pranjalptll1210-alt/is117005-research/issues/1)
