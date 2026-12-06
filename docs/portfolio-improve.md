@@ -10,7 +10,7 @@ I selected Build A as my final version.
 
 ## Project Links
 
-- [Build A](./build-a.html)
-- [Build B](./build-b.html)
+- [Build A](https://pranjalptll1210-alt.github.io/is117005-research/build-a.html)
+- [Build B](https://pranjalptll1210-alt.github.io/is117005-research/build-b.html)
 - [Source Code](https://github.com/pranjalptll1210-alt/is117005-research)
 - [Peer Feedback](https://github.com/pranjalptll1210-alt/is117005-research/issues/1)
