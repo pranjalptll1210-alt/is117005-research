@@ -78,3 +78,12 @@ Instead of automatically using every suggestion, I reviewed the output and decid
 Build A is designed around the idea that visitors should see my work immediately.
 
 The projects come before my background and skills so someone reviewing my portfolio can quickly open the live websites and code.
+## Career Goal
+
+Aspiring Forward Deployed Engineer focused on solving real-world business problems through technology and data.
+
+## Project Repositories
+
+- [Personal Portfolio](https://github.com/pranjalptll1210-alt/is117005-research)
+- [OFFHOUR](https://github.com/pranjalptll1210-alt/is117-brand-studio)
+- [Thrill Pass](https://github.com/ezinneorekie266/is117-thrillpass)
