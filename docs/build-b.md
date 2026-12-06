@@ -76,6 +76,10 @@ I used AI during research, planning, writing, and troubleshooting.
 I reviewed the suggestions before using them and changed anything that did not fit my project or sound like me. I also tested my own work after making changes.
 
 ---
+
+Build B is designed to introduce me before showing my projects.
+
+The goal is to help a visitor understand my background and skills first, then look at examples of how I applied those skills in my work.
 ## Career Goal
 
 Aspiring Forward Deployed Engineer focused on solving real-world business problems through technology and data.
@@ -85,8 +89,3 @@ Aspiring Forward Deployed Engineer focused on solving real-world business proble
 - [Personal Portfolio](https://github.com/pranjalptll1210-alt/is117005-research)
 - [OFFHOUR](https://github.com/pranjalptll1210-alt/is117-brand-studio)
 - [Thrill Pass](https://github.com/ezinneorekie266/is117-thrillpass)
-## Why I Built This Version
-
-Build B is designed to introduce me before showing my projects.
-
-The goal is to help a visitor understand my background and skills first, then look at examples of how I applied those skills in my work.
