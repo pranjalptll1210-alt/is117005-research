@@ -2,24 +2,39 @@
 
 Hi, I'm Pranjal Patel. I'm a Business & Information Systems student at NJIT interested in using technology to solve business problems.
 
-This version of my portfolio puts my projects first so a recruiter or visitor can immediately see what I have built.
+**Career Goal:** Aspiring Forward Deployed Engineer focused on solving real-world business problems through technology and data.
+
+My career research influenced this portfolio because I wanted employers to easily find evidence of my technical skills, problem-solving abilities, and project experience.
+
+This version puts my projects first so hiring managers can immediately see what I have built.
 
 ---
 
 ## Featured Projects
 
+### Personal Portfolio — Website Development
+
+I created two portfolio layouts to compare how easily hiring managers can find my projects, skills, and professional information.
+
+- [Project Case Study](portfolio-improve.html)
+- [Portfolio Build A](build-a.html)
+- [Portfolio Build B](build-b.html)
+- [Source Code](https://github.com/pranjalptll1210-alt/is117005-research)
+
+---
+
 ### OFFHOUR — T-Shirt Store
 
 OFFHOUR is a streetwear concept I created for my IS117 website development class.
 
-I worked on the brand direction, page structure, storefront design, product presentation, styling, and interactive demo bag.
+I worked on the brand direction, page structure, storefront design, product presentation, styling, and interactive demo checkout.
 
-I used AI to help brainstorm design ideas, troubleshoot parts of the code, and review wording. I still made the final design decisions and tested the website myself.
+I created two versions to compare the shopping experience and tested whether demo orders remained saved after refreshing the page.
 
-**Status:** In progress / improving for final demo
-
-- [View OFFHOUR](https://pranjalptll1210-alt.github.io/is117-brand-studio/)
-- [View OFFHOUR Code](https://github.com/pranjalptll1210-alt/is117-brand-studio)
+- [Project Case Study](tshirt-improve.html)
+- [OFFHOUR Build A](https://pranjalptll1210-alt.github.io/is117-brand-studio/build-a.html)
+- [OFFHOUR Build B](https://pranjalptll1210-alt.github.io/is117-brand-studio/build-b.html)
+- [Source Code](https://github.com/pranjalptll1210-alt/is117-brand-studio)
 
 ---
 
@@ -36,10 +51,11 @@ My contribution included:
 
 Our group documented our research, decisions, feedback, and planned website features.
 
-**Status:** Group project still in progress
+**Status:** Group project still in progress.
 
+- [Individual Project Case Study](group-individual.html)
 - [View Thrill Pass](https://ezinneorekie266.github.io/is117-thrillpass/)
-- [View Thrill Pass Code](https://github.com/ezinneorekie266/is117-thrillpass)
+- [Source Code](https://github.com/ezinneorekie266/is117-thrillpass)
 
 ---
 
@@ -61,29 +77,25 @@ My current skills include:
 
 ## Professional Links
 
-
 - [GitHub](https://github.com/pranjalptll1210-alt)
 - [LinkedIn](https://www.linkedin.com/in/pranjal-jp-patel)
 - [Résumé](https://github.com/pranjalptll1210-alt/is117005-research/blob/main/docs/public/pranjal-patel-resume-2026.pdf)
+
 ---
 
 ## How I Used AI
 
 I used AI as a support tool during research, planning, writing, and troubleshooting.
 
-Instead of automatically using every suggestion, I reviewed the output and decided what actually fit my projects. I also tested changes myself and revised anything that did not work or did not sound like me.
+Instead of automatically using every suggestion, I reviewed the output and decided what actually fit my projects. I also tested changes myself and revised anything that did not work.
 
-## Why I Built This Version
+---
 
-Build A is designed around the idea that visitors should see my work immediately.
+## Why I Selected Build A
 
-The projects come before my background and skills so someone reviewing my portfolio can quickly open the live websites and code.
-## Career Goal
+Build A allows visitors to see my work immediately.
 
-Aspiring Forward Deployed Engineer focused on solving real-world business problems through technology and data.
+My peer reviewer preferred the projects-first layout because it made the projects easier to find. Based on this feedback, I selected Build A as my preferred portfolio design.
 
-## Project Repositories
-
-- [Personal Portfolio](https://github.com/pranjalptll1210-alt/is117005-research)
-- [OFFHOUR](https://github.com/pranjalptll1210-alt/is117-brand-studio)
-- [Thrill Pass](https://github.com/ezinneorekie266/is117-thrillpass)
+- [Portfolio Feedback and Improvements](portfolio-improve.html)
+- [Peer Review Issue](https://github.com/pranjalptll1210-alt/is117005-research/issues/1)
